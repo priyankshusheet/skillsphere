@@ -33,7 +33,7 @@ A comprehensive SaaS platform for skills assessment, learning management, and ca
 
 ```bash
 # Clone the repository
-git clone https://github.com/your-username/skillsphere.git
+git clone https://github.com/priyankshusheet/skillsphere.git
 cd skillsphere
 
 # Install dependencies
@@ -169,7 +169,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 ## 🆘 Support
 
 - **Documentation**: [docs/README.md](docs/README.md)
-- **Issues**: [GitHub Issues](https://github.com/your-username/skillsphere/issues)
+- **Issues**: [GitHub Issues](https://github.com/priyankshusheet/skillsphere/issues)
 - **Email**: support@skillsphere.com
 
 ## 🔄 Version History
